@@ -12,3 +12,6 @@ The player will be able to move using the two side arrow keys to dodge the proje
 the projectile the player will shoot to kill the incoming aliens will sit outside the game so it is out of sight and when space bar is pressed it will teleport to the player and then shoot.
 
 The back ground will be black and the aliens and player will be white.
+
+there will be sounds played when the alien horde is killed or when the player gets through all 5 waves the "win" screen will display and if the player dies before finishing wave 5 then the "lost" screen will display.
+
